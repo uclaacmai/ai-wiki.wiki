@@ -34,6 +34,15 @@ Essential Libraries & Other Practical Things
 
 Cool Datasets
 
-Key Papers in Deep Learning
+Key Papers (reading the Deep Learning book before these would be a good idea)
+
+* The first paper on "AI": http://www-formal.stanford.edu/jmc/history/dartmouth/dartmouth.html
+* Decision Trees (most commonly used algorithm in industry): http://hunch.net/~coms-4771/quinlan.pdf
+* SVMs (very commonly used): http://www.svms.org/training/BOGV92.pdf
+* Fast algorithm for deep learning (started all of the current research in deep learning): https://www.cs.toronto.edu/~hinton/absps/fastnc.pdf
+* Convolutional Networks (state of the art in image recognition): https://papers.nips.cc/paper/4824-imagenet-classification-with-deep-convolutional-neural-networks
+* Recurrent Neural Networks/LSTM (state of the art in NLP): https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/43905.pdf
+* Generative Adversarial Networks: https://arxiv.org/abs/1406.2661
+
 
 Other AI
