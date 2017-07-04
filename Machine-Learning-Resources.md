@@ -3,7 +3,7 @@ If you find a resource that isn't on here, please add it!
 ACM's Post on Getting Started in Machine Learning: https://medium.com/techatucla/getting-started-in-machine-learning-c68bdd739c44
 
 Introduction to Machine Learning
-* Python Machine Learning: https://sebastianraschka.com/pdf/books/pymle/errata_1st.pdf
+* Python Machine Learning: https://sebastianraschka.com/pdf/books/pymle/errata_1st.pdf (most advised, very practical and every algorithm is implemented from scratch)
 * Coursera Course that started it all: https://www.coursera.org/learn/machine-learning
 * Pattern Recognition and Machine Learning (very in-depth): http://www.springer.com/us/book/9780387310732
 * Slides from UCLA CS 260/CS 188/CS M146: http://web.cs.ucla.edu/~ameet/teaching/winter17/cs260/
