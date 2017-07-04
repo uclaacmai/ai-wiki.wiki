@@ -2,6 +2,11 @@ If you find a resource that isn't on here, please add it!
 
 ACM's Post on Getting Started in Machine Learning: https://medium.com/techatucla/getting-started-in-machine-learning-c68bdd739c44
 
+Recommended Background before you begin
+* Programming Proficiency (CS 32 level)
+* Knowledge of Python
+* Basics of calculus and statistics (chain rule, derivatives of summations, independence, Bayes Theorem)
+
 Introduction to Machine Learning
 * Python Machine Learning: https://sebastianraschka.com/pdf/books/pymle/errata_1st.pdf (most advised, very practical and every algorithm is implemented from scratch)
 * Coursera Course that started it all: https://www.coursera.org/learn/machine-learning
